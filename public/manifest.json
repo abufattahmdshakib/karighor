@@ -1,0 +1,18 @@
+{
+  "name": "Karigor Stylist",
+  "short_name": "Karigor",
+  "description": "নাপিতদের জন্য ডেইলি ওয়ার্ক অ্যাপ - Daily work companion app for stylists",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#04112A",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
